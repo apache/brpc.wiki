@@ -50,7 +50,7 @@ The following table is filled according to the [Apache Maturity Model](https://c
 | **QU20** | The project puts a very high priority on producing secure software. | **YES.** All security issues will be addressed within 3 days. |
 | **QU30** | The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them. | **YES.** Website provides a [security page](https://brpc.apache.org/docs/community/security/) |
 | **QU40** | The project puts a high priority on backwards compatibility and aims to document any incompatible changes and provide tools and documentation to help users transition to new features. | **YES.** All releases are backwards compatibility. |
-| **QU50** | The project strives to respond to documented bug reports in a timely manner. | **YES.** The project has resolved 700+ issues and 400+ pull requests so far, with prompt response. |
+| **QU50** | The project strives to respond to documented bug reports in a timely manner. | **YES.** The project has resolved 990+ issues and 650+ pull requests so far, with prompt response. |
 
 **Community**
 
