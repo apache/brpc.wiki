@@ -50,7 +50,7 @@ The following table is filled according to the [Apache Maturity Model](https://c
 | **QU20** | The project puts a very high priority on producing secure software. | **YES.** All security issues will be addressed within 3 days. |
 | **QU30** | The project provides a well-documented, secure and private channel to report security issues, along with a documented way of responding to them. | **YES.** Website provides a [security page](https://brpc.apache.org/docs/community/security/) |
 | **QU40** | The project puts a high priority on backwards compatibility and aims to document any incompatible changes and provide tools and documentation to help users transition to new features. | **YES.** All releases are backwards compatibility. |
-| **QU50** | The project strives to respond to documented bug reports in a timely manner. | **YES.** The project has resolved 990+ issues and 650+ pull requests so far, with prompt response. |
+| **QU50** | The project strives to respond to documented bug reports in a timely manner. | **YES.** The project has resolved 1000+ issues and 600+ pull requests so far, with prompt response. |
 
 **Community**
 
@@ -59,7 +59,7 @@ The following table is filled according to the [Apache Maturity Model](https://c
 | **CO10** | The project has a well-known homepage that points to all the information required to operate according to this maturity model. | **YES.** The [website](https://brpc.apache.org/) includes all information user need to run bRPC. |
 | **CO20** | The community welcomes contributions from anyone who acts in good faith and in a respectful manner, and who adds value to the project. | **YES.** bRPC provides [Contributing guide](https://github.com/apache/incubator-brpc/blob/master/CONTRIBUTING.md) and welcome all good contributions. |
 | **CO30** | Contributions include source code, documentation, constructive bug reports, constructive discussions, marketing and generally anything that adds value to the project. | **YES.** All good contributions including code and non-code are welcomed. |
-| **CO40** | The community strives to be meritocratic and gives more rights and responsibilities to contributors who, over time, add value to the project. | **YES.** The community has elected 4 new PPMC members and 10 new committers so far. |
+| **CO40** | The community strives to be meritocratic and gives more rights and responsibilities to contributors who, over time, add value to the project. | **YES.** The community has elected 5 new PPMC members and 10 new committers so far. |
 | **CO50** | The project documents how contributors can earn more rights such as commit access or decision power, and applies these principles consistently. | **YES.** With the document [committer guide](https://brpc.apache.org/docs/community/committer/). 
 | **CO60** | The community operates based on consensus of its members (see CS10) who have decision power. Dictators, benevolent or not, are not welcome in Apache projects. | **YES.** All decisions are made after vote by community members. |
 | **CO70** | The project strives to answer user questions in a timely manner. | **YES.** We use dev@brpc, [Github issue](https://github.com/apache/incubator-brpc/issues) to do this in a timely manner. |
@@ -78,7 +78,7 @@ The following table is filled according to the [Apache Maturity Model](https://c
 
 | **ID**   | **Description**                                                                                                                                                                                                                                                                 | **Status** |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
-| **IN10** | The project is independent from any corporate or organizational influence. | **YES.** The PPMC members and committer of bRPC are from 10+ companies, and majority of them are NOT From the company that donated this project. |
+| **IN10** | The project is independent from any corporate or organizational influence. | **YES.** The PPMC members of bRPC are from 8 companies, and majority of them are NOT From the company that donated this project. Committers of bRPC are from 10+ companies. |
 | **IN20** | Contributors act as themselves, not as representatives of a corporation or organization. | **YES.** The contributors act on their own initiative without representing a corporation or organization. |
 
 
